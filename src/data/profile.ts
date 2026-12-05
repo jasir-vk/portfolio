@@ -20,7 +20,7 @@ export const profile = {
   about: [
     `I'm a full-stack developer who works deep inside
      HRMS platforms — the systems that mark attendance, run payroll and route leave requests through
-     approval chains, used by 7 companies. I also build an AI-first ERP for Indian SMEs and AI agent
+     approval chains, used by 7+ companies and 1,000+ employees. I also build an AI-first ERP for Indian SMEs and AI agent
      platforms. That work taught me to care about correctness: when your code pays people's
      salaries, "mostly works" is not an option.`,
     `Outside work I like building products end to end — a dating app, a barber shop booking system,
@@ -39,7 +39,7 @@ export const profile = {
 // Quick-scan credibility strip shown under the hero
 export const stats = [
   { value: '~2', label: 'years experience' },
-  { value: '7', label: 'companies on our HRMS' },
+  { value: '1,000+', label: 'employees on our HRMS' },
   { value: '2', label: 'apps published to stores' },
 ] as const
 
@@ -73,7 +73,7 @@ export const experience = [
     org: 'Data Nexus Labs',
     period: 'Mar 2025 — Present',
     summary:
-      'Full-stack developer across the RadixHR HRMS (used by 7 companies), its next-gen rewrite Workly, an AI-first ERP for Indian SMEs and AI agent platforms — web, API, mobile and on-prem.',
+      'Full-stack developer across the RadixHR HRMS (used by 7+ companies and 1,000+ employees), its next-gen rewrite Workly, an AI-first ERP for Indian SMEs and AI agent platforms — web, API, mobile and on-prem.',
     highlights: [
       {
         name: 'RadixHR HRMS',
@@ -157,7 +157,7 @@ export const achievements = [
     icon: 'architecture',
     title: 'Core HRMS Modules',
     detail:
-      'Built core modules for an HRMS used by 7 companies — payroll processing, attendance tracking, and leave and attendance request approval workflows — plus an AI HR assistant using the OpenAI API and Vercel AI SDK.',
+      'Built core modules for an HRMS used by 7+ companies and 1,000+ employees — payroll processing, attendance tracking, and leave and attendance request approval workflows — plus an AI HR assistant using the OpenAI API and Vercel AI SDK.',
   },
   {
     icon: 'google',
