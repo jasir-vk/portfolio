@@ -16,6 +16,13 @@ import {
   SiSupabase,
   SiTailwindcss,
   SiVercel,
+  SiVuedotjs,
+  SiExpo,
+  SiTrpc,
+  SiGraphql,
+  SiDrizzle,
+  SiRedis,
+  SiDocker,
 } from 'react-icons/si'
 import Section from './Section'
 import { skills } from '../data/profile'
@@ -36,6 +43,13 @@ const icons: Record<string, IconType> = {
   supabase: SiSupabase,
   tailwind: SiTailwindcss,
   vercel: SiVercel,
+  vue: SiVuedotjs,
+  expo: SiExpo,
+  trpc: SiTrpc,
+  graphql: SiGraphql,
+  drizzle: SiDrizzle,
+  redis: SiRedis,
+  docker: SiDocker,
 }
 
 export default function Skills() {

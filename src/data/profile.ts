@@ -10,8 +10,8 @@ export const profile = {
   role: 'Software Developer',
   // Roles cycled by the hero typing animation
   rotatingRoles: ['Software Developer', 'React Developer', 'Node.js Developer', 'Full-Stack Developer'],
-  tagline: '2+ years turning HR workflows and everyday problems into fast, reliable web apps.',
-  location: 'India',
+  tagline: '~2 years building HRMS, ERP and AI platforms across web, API and mobile.',
+  location: 'Thrissur, Kerala, India',
   email: 'jasivkmohammed@gmail.com',
   github: 'https://github.com/jasir-vk',
   linkedin: 'https://www.linkedin.com/in/jasirvk',
@@ -20,7 +20,8 @@ export const profile = {
   about: [
     `I'm a full-stack developer who works deep inside
      HRMS platforms — the systems that mark attendance, run payroll and route leave requests through
-     approval chains. That work taught me to care about correctness: when your code pays people's
+     approval chains, used by 7 companies. I also build an AI-first ERP for Indian SMEs and AI agent
+     platforms. That work taught me to care about correctness: when your code pays people's
      salaries, "mostly works" is not an option.`,
     `Outside work I like building products end to end — a dating app, a barber shop booking system,
      a credit reminder tool — owning everything from the database schema to the last hover state.`,
@@ -37,8 +38,8 @@ export const profile = {
 
 // Quick-scan credibility strip shown under the hero
 export const stats = [
-  { value: '2+', label: 'years experience' },
-  { value: '6', label: 'projects built' },
+  { value: '~2', label: 'years experience' },
+  { value: '7', label: 'companies on our HRMS' },
   { value: '2', label: 'apps published to stores' },
 ] as const
 
@@ -47,15 +48,21 @@ export const skills = [
   { name: 'TypeScript', icon: 'typescript' },
   { name: 'React', icon: 'react' },
   { name: 'Next.js', icon: 'nextjs' },
+  { name: 'Vue 3', icon: 'vue' },
+  { name: 'React Native (Expo)', icon: 'expo' },
   { name: 'Node.js', icon: 'nodejs' },
-  { name: 'Express', icon: 'express' },
   { name: 'NestJS', icon: 'nestjs' },
+  { name: 'Express', icon: 'express' },
+  { name: 'tRPC', icon: 'trpc' },
+  { name: 'GraphQL', icon: 'graphql' },
   { name: 'Python', icon: 'python' },
-  { name: 'HTML & CSS', icon: 'html' },
   { name: 'Tailwind CSS', icon: 'tailwind' },
-  { name: 'MongoDB', icon: 'mongodb' },
   { name: 'PostgreSQL', icon: 'postgresql' },
+  { name: 'Drizzle ORM', icon: 'drizzle' },
+  { name: 'MongoDB', icon: 'mongodb' },
+  { name: 'Redis', icon: 'redis' },
   { name: 'Supabase', icon: 'supabase' },
+  { name: 'Docker', icon: 'docker' },
   { name: 'Vercel AI SDK', icon: 'vercel' },
   { name: 'Git', icon: 'git' },
 ] as const
@@ -66,41 +73,79 @@ export const experience = [
     org: 'Data Nexus Labs',
     period: 'Mar 2025 — Present',
     summary:
-      'Core developer on an HRMS platform used daily by HR teams and employees, plus a B2B e-commerce platform with web and mobile apps.',
+      'Full-stack developer across the RadixHR HRMS (used by 7 companies), its next-gen rewrite Workly, an AI-first ERP for Indian SMEs and AI agent platforms — web, API, mobile and on-prem.',
     highlights: [
       {
-        name: 'Attendance management',
-        detail: 'Daily check-in/check-out tracking with shift rules, late marks and monthly attendance summaries.',
+        name: 'RadixHR HRMS',
+        detail: 'Attendance, payroll, leave and approval features on NestJS/GraphQL microservices and a Vue 3 frontend — leave accrual & rollover, bulk attendance-log processing, ESS user limits, a shift-assignment rewrite and the AI HR agent UI.',
       },
       {
-        name: 'Payroll processing',
-        detail: 'Salary computation from attendance and leave data — earnings, deductions and payslip generation.',
+        name: 'Workly — next-gen HR platform',
+        detail: 'Next.js, Hono, tRPC, Drizzle and Inngest; built on-prem deployment support (Docker, S3) for enterprise clients and the Expo ESS mobile app with biometric login, location and push notifications.',
       },
       {
-        name: 'Leave requests with approval workflow',
-        detail: 'Multi-step workflow where requests move from employee to manager to HR, with balances updated automatically.',
+        name: 'Flint — AI ERP for Indian SMEs',
+        detail: 'React 19, TanStack Router, tRPC and Drizzle/PostgreSQL; built the B2B store admin, quotations with PDF, returns, POS tools, GST/GSTIN handling and pack pricing.',
+      },
+      {
+        name: 'Flowtrail AI agent platforms',
+        detail: 'Migrated auth to Supabase and built a Xero OAuth2 integration, a MongoDB explorer, Razorpay billing with subscription limits and voice-to-text chat.',
       },
     ],
     // Rendered as the animated workflow strip in the Experience section
     workflow: ['Employee request', 'Manager review', 'HR approval', 'Payroll sync'],
   },
   {
+    title: 'Self-Directed Learning & Projects',
+    org: 'Independent',
+    period: 'Jul 2023 — Feb 2025',
+    summary: 'Focused on the modern JavaScript stack through hands-on full-stack projects.',
+    highlights: [
+      {
+        name: 'Full-stack JavaScript',
+        detail: 'Learned React, Node.js, MongoDB, TypeScript and Next.js by building complete applications.',
+      },
+      {
+        name: 'MERN certification',
+        detail: 'Completed the LearnBuds MERN Stack internship and certification.',
+      },
+    ],
+    workflow: [],
+  },
+  {
+    title: 'MERN Stack Developer Intern',
+    org: 'LearnBuds',
+    period: 'Aug 2024 — Sep 2024',
+    summary: '45-day internship building a full-stack MERN application.',
+    highlights: [
+      {
+        name: 'Dating app',
+        detail: 'Built a React, Node.js, Express and MongoDB app with ~30 REST endpoints and 7 Mongoose models.',
+      },
+      {
+        name: 'Real-time & auth',
+        detail: 'Real-time 1:1 chat over Socket.io, Google OAuth via Passport.js and Cloudinary photo uploads.',
+      },
+    ],
+    workflow: [],
+  },
+  {
     title: 'Python Django Intern',
     org: 'One Team Solutions, Kochi',
-    period: 'Jan 2022 — Dec 2023',
+    period: 'Sep 2022 — Jul 2023',
     summary: 'Internship focused on backend web development with Python and Django.',
     highlights: [
       {
         name: 'Django projects',
-        detail: 'Built web application projects using Python and Django.',
+        detail: 'Built web applications with Python and Django.',
       },
       {
         name: 'Framework fundamentals',
-        detail: 'Created database models, views and templates using the Django framework.',
+        detail: 'Designed database models, views and templates using the MVT pattern.',
       },
       {
         name: 'Team workflow',
-        detail: 'Learned Git, version control and team development practices.',
+        detail: 'Worked in a team using a Git branching and code-review workflow.',
       },
     ],
     workflow: [],
@@ -112,7 +157,7 @@ export const achievements = [
     icon: 'architecture',
     title: 'Core HRMS Modules',
     detail:
-      'Built core HRMS modules — payroll processing, attendance tracking, and leave request and attendance request approval workflows — and configured an AI chat assistant using the OpenAI API and Vercel AI SDK.',
+      'Built core modules for an HRMS used by 7 companies — payroll processing, attendance tracking, and leave and attendance request approval workflows — plus an AI HR assistant using the OpenAI API and Vercel AI SDK.',
   },
   {
     icon: 'google',
@@ -122,9 +167,9 @@ export const achievements = [
   },
   {
     icon: 'commerce',
-    title: 'B2B E-commerce Application',
+    title: 'AI ERP & B2B Store',
     detail:
-      'Developing a B2B e-commerce platform with separate admin and client applications — business buyers browse catalogs and place bulk purchase orders through the client mobile app, while administrators manage products, orders and buyers from the admin panel.',
+      'Building an AI-first ERP for Indian SMEs with a B2B storefront — store admin, quotations with PDF, returns, POS tools and GST/GSTIN compliance — on React 19, tRPC and Drizzle/PostgreSQL.',
   },
   {
     icon: 'mobile',
@@ -195,7 +240,7 @@ export const projects = [
   },
   {
     visual: 'dating', // picks the animated scene on the card: dating | barber | credit | shop
-    shots: ['/shots/dating/01-cover.jpg', '/shots/dating/02-landing.jpg', '/shots/dating/03-home.jpg', '/shots/dating/04-chat.jpg'],
+    shots: ['/shots/dating/01-cover.jpg', '/shots/dating/02-landing.jpg', '/shots/dating/03-discover.jpg', '/shots/dating/04-profile.jpg', '/shots/dating/05-likes.jpg', '/shots/dating/06-match.jpg', '/shots/dating/07-chat.jpg'],
     title: 'Dating App',
     description:
       'BuddyPair — a MERN dating app with profile discovery, friend requests and matching, real-time chat between matches over Socket.io, Google sign-in and photo uploads to Cloudinary.',
