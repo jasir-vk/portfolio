@@ -61,7 +61,24 @@ export default function Projects() {
                   </ul>
                 </details>
               )}
+              {'demoLogins' in project && (
+                <div className="demo-logins">
+                  <span className="demo-logins-title">Demo logins</span>
+                  {project.demoLogins.map((d) => (
+                    <div className="demo-login" key={d.role}>
+                      <b>{d.role}</b>
+                      <code>{d.email}</code>
+                      <code>{d.password}</code>
+                    </div>
+                  ))}
+                </div>
+              )}
               <div className="project-actions">
+                {'demo' in project && (
+                  <a className="project-link" href={project.demo} target="_blank" rel="noreferrer">
+                    Live demo <FiArrowUpRight />
+                  </a>
+                )}
                 {shots.length > 0 && (
                   <button className="project-link" onClick={() => setGallery(i)}>
                     <FiImage /> View screenshots

@@ -184,11 +184,17 @@ export const projects = [
     visual: 'barber',
     // Screenshots for the card cover + gallery popup (first = cover). Empty array falls back to the animation.
     shots: ['/shots/barber/01-dashboard.jpg', '/shots/barber/02-appointments.jpg', '/shots/barber/03-services.jpg', '/shots/barber/04-shop-page.jpg', '/shots/barber/05-my-bookings.jpg', '/shots/barber/06-register-barber.jpg'],
-    private: true, // repo is private: card shows a 'code on request' note instead of a GitHub link
     title: 'BarberBook — Shop Booking',
     description:
-      'Barber shop booking platform — customers book through a 4-step wizard, watch live queue status in real time and pay deposits with Stripe; barbers manage services, schedules and walk-in queues from their own dashboard.',
-    tech: ['Next.js', 'TypeScript', 'Supabase', 'Stripe', 'Tailwind CSS'],
+      'Barber shop booking platform — customers book through a 4-step wizard, reschedule, leave reviews and watch live queue status in real time; barbers manage services, schedules, appointments and walk-in queues from their own dashboard.',
+    tech: ['Next.js', 'TypeScript', 'Supabase', 'Tailwind CSS', 'Playwright'],
+    demo: 'https://barber-shop-booking-system-seven.vercel.app',
+    // Shared demo accounts shown on the card so visitors can try both roles
+    demoLogins: [
+      { role: 'Barber', email: 'testbarber@barberbook.test', password: 'TestPass123!' },
+      { role: 'Customer', email: 'testcustomer@barberbook.test', password: 'TestPass123!' },
+    ],
+    link: 'https://github.com/jasir-vk/Barber-Shop-Booking-System',
     // Detailed layer-by-layer stack, shown in the expandable "Full tech stack" on the card
     stack: [
       ['Framework', 'Next.js 16 (App Router)'],
@@ -198,7 +204,7 @@ export const projects = [
       ['State', 'Zustand'],
       ['Database & Auth', 'Supabase (PostgreSQL)'],
       ['Real-time', 'Supabase Realtime'],
-      ['Payments', 'Stripe'],
+      ['Hosting', 'Vercel'],
       ['Forms', 'React Hook Form + Zod'],
       ['Testing', 'Playwright (E2E)'],
     ],

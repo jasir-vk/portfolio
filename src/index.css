@@ -1143,6 +1143,43 @@ button.project-link {
   gap: 0.6rem 1.4rem;
 }
 
+.demo-logins {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--glass);
+  font-size: 0.78rem;
+}
+
+.demo-logins-title {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.demo-login {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
+}
+
+.demo-login b {
+  min-width: 4.5rem;
+  color: var(--text);
+}
+
+.demo-login code {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent-2);
+  word-break: break-all;
+}
+
 .project-note {
   display: inline-flex;
   align-items: center;
